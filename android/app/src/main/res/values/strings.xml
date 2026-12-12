@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Market Mosaic</string>
+    <string name="app_title">MARKET MOSAIC</string>
+    <string name="splash_tagline">SETTING THE AWNINGS</string>
+    <string name="loading">LOADING</string>
+
+    <string name="menu_tagline">ONE ARRANGEMENT. THREE SUNS. EVERY SIGN.</string>
+    <string name="play">PLAY</string>
+    <string name="market_rules">MARKET RULES</string>
+    <string name="shade_hints_on">SHADE HINTS ON</string>
+    <string name="shade_hints_off">SHADE HINTS OFF</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="no_markets_yet">NO MARKETS OPENED YET</string>
+    <string name="stat_best_streak">BEST STREAK</string>
+    <string name="stat_markets">MARKETS</string>
+    <string name="stat_best_score">BEST SCORE</string>
+
+    <string name="market_number">MARKET %1$02d</string>
+    <string name="sun_early">EARLY</string>
+    <string name="sun_mid">MID</string>
+    <string name="sun_late">LATE</string>
+    <string name="sign_shade">SHADE</string>
+    <string name="sign_exact">%1$d</string>
+    <string name="sign_range">%1$d-%2$d</string>
+    <string name="value_pair">%1$d/%2$d</string>
+    <string name="hint_tap_awning">TAP AN AWNING TO CHANGE ITS CANVAS</string>
+    <string name="preview">PREVIEW</string>
+    <string name="submit_deal">SUBMIT DEAL</string>
+    <string name="no_canvas_left">NO CANVAS LEFT</string>
+    <string name="fixed_by_guild">FIXED BY THE GUILD</string>
+    <string name="stat_canvas">CANVAS</string>
+    <string name="stat_signs">SIGNS</string>
+    <string name="stat_streak">STREAK</string>
+    <string name="state_closed">CLOSED</string>
+    <string name="state_half">HALF</string>
+    <string name="state_full">FULL</string>
+    <string name="state_locked">FIXED BY THE GUILD</string>
+
+    <string name="result_open">MARKET OPEN</string>
+    <string name="result_rejected">SHADE REJECTED</string>
+    <string name="result_all_satisfied">EVERY SIGN SATISFIED</string>
+    <string name="result_wrong_signs">SIGNS STILL WRONG: %1$d</string>
+    <string name="best_score_line">BEST SCORE %1$d</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_canvas_saved">CANVAS SAVED</string>
+    <string name="stall_label">STALL %1$d</string>
+    <string name="trade_again">TRADE AGAIN</string>
+    <string name="try_again">TRY AGAIN</string>
+    <string name="menu">MENU</string>
+
+    <string name="pause_title">MARKET BREAK</string>
+    <string name="pause_summary">CANVAS %1$d/%2$d · SIGNS %3$d/%4$d</string>
+    <string name="resume">RESUME</string>
+    <string name="close">CLOSE</string>
+    <string name="rules_closed">CLOSED CANVAS CASTS NO SHADE</string>
+    <string name="rules_half">HALF CANVAS SHADES ONE STALL</string>
+    <string name="rules_full">FULL CANVAS SHADES TWO STALLS</string>
+    <string name="rules_sun">THE SUN PASSES THREE FIXED POSITIONS. SHADOWS SLIDE ONE STALL LEFT, THEN STRAIGHT DOWN, THEN ONE STALL RIGHT.</string>
+    <string name="rules_signs">EACH SIGN ASKS FOR A SHADE RANGE COUNTED OVER THE THREE SUNS. ONE ARRANGEMENT MUST SATISFY THEM ALL.</string>
+    <string name="rules_budget">THE CANVAS BUDGET LIMITS HOW MANY AWNINGS CAN BE FULLY SPREAD.</string>
+
+    <string name="cd_pause">MARKET BREAK</string>
+    <string name="cd_market_wares">MARKET WARES</string>
+    <string name="cd_stall_produce">STALL WARES</string>
+    <string name="cd_stall_sign">SIGN OF STALL %1$d</string>
+    <string name="cd_awning">AWNING %1$d</string>
+    <string name="cd_sun_position">SUN POSITION %1$s</string>
+    <string name="sign_state">SHADED IN %1$d OF %2$d SUN POSITIONS</string>
+</resources>
